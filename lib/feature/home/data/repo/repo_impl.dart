@@ -34,6 +34,7 @@ class HomeRepoImpl implements HomeRepo{
     try {
        Map<String, dynamic>json =await apiService.post(
         endpoint: "auth/signUp",
+
         data: data,
       );
       Map<String,dynamic> result = (json["user"] );
